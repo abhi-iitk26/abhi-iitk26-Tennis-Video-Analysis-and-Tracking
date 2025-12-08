@@ -1,4 +1,0 @@
-ultralytics
-roboflow
-ipykernel
-lap
